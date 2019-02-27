@@ -9,6 +9,11 @@ When shown in the mod originally it has this texture: ![](https://github.com/The
 ## Technical Information
 Class: `ItemBase`
 
+Constructor:
+```java
+ItemBase(String name, CreativeTabs tab)
+```
+
 Parameters:
 - `name`: A `String` object that specifies the internal name of the item.
 - `tab`: A `CreativeTabs` object that specifies the tab of the creative inventory that the item will be placed in.
@@ -18,7 +23,7 @@ Parameters:
 ```java
 public static final ItemBase RUBY = new ItemBase("ruby", CreativeTabs.MATERIALS);
 ```
-2. To create a potion brewing ingredient called a Ghast Eye:
+2. To create an obsidian ingot item that will go in the Decorations tab of the creative inventory (because why not):
 ```java
-public static final ItemBase GHAST_EYE = new ItemBase("ghast_eye", CreativeTabs.GHAST_EYE);
+public static final ItemBase OBSIDIAN_INGOT = new ItemBase("obsidian_ingot", CreativeTabs.DECORATIONS);
 ```
