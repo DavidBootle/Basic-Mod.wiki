@@ -8,6 +8,7 @@ When shown in the mod originally it has this texture: ![](https://github.com/The
 
 ## Technical Information
 Class: `ItemBase`
+
 Parameters:
 - `name`: A `String` object that specifies the internal name of the item.
 - `tab`: A `CreativeTabs` object that specifies the tab of the creative inventory that the item will be placed in.
