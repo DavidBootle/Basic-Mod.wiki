@@ -3,3 +3,8 @@ Basic mod is simply a mod that contains framework and examples for Minecraft mod
 
 ## Included Items
 - [Basic Item](https://github.com/TheWeirdSquid/Basic-Mod/wiki/Basic-Item)
+
+## Included Classes
+- [ItemBase](https://github.com/TheWeirdSquid/Basic-Mod/wiki/ItemBase)
+
+## Included Utility Classes
